@@ -1,0 +1,10 @@
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\bin\Debug\CrudWinForms.exe.config
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\bin\Debug\CrudWinForms.exe
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\bin\Debug\CrudWinForms.pdb
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.csprojAssemblyReference.cache
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.Form1.resources
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.Properties.Resources.resources
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.exe
+C:\Users\HP\source\repos\CrudWinForms\CrudWinForms\obj\Debug\CrudWinForms.pdb
